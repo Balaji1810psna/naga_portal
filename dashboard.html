@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>NAGA ERP DASHBOARD</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body class="dashboard-body">
+
+<nav class="navbar navbar-dark bg-dark">
+
+<div class="container-fluid">
+
+<a class="navbar-brand fw-bold">
+<i class="bi bi-building"></i>
+NAGA ERP PORTAL
+</a>
+
+<div>
+
+<a href="/dashboard" class="btn btn-primary me-2">
+<i class="bi bi-house-fill"></i>
+Home
+</a>
+
+<a href="/logout" class="btn btn-danger">
+<i class="bi bi-box-arrow-right"></i>
+Logout
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<h1 class="text-center text-primary fw-bold mb-5">
+NAGA ERP DASHBOARD
+</h1>
+
+<div class="row g-4">
+
+<!-- OYALO -->
+
+<div class="col-md-4">
+
+<a href="/app/oyalo" class="text-decoration-none">
+
+<div class="card shadow-lg h-100 app-card">
+
+<div class="card-body text-center">
+
+<h3>🏢 OYALO</h3>
+
+<p>Operations & Logistics Management</p>
+
+</div>
+
+</div>
+
+</a>
+
+</div>
+
+<!-- HRMS -->
+
+<div class="col-md-4">
+
+<a href="/app/hrms" class="text-decoration-none">
+
+<div class="card shadow-lg h-100 app-card">
+
+<div class="card-body text-center">
+
+<h3>👥 HRMS</h3>
+
+<p>Human Resource Management</p>
+
+</div>
+
+</div>
+
+</a>
+
+</div>
+
+<!-- CRM -->
+
+<div class="col-md-4">
+
+<a href="/app/crm" class="text-decoration-none">
+
+<div class="card shadow-lg h-100 app-card">
+
+<div class="card-body text-center">
+
+<h3>📊 CRM</h3>
+
+<p>Customer Relationship Management</p>
+
+</div>
+
+</div>
+
+</a>
+
+</div>
+
+<!-- ERP -->
+
+<div class="col-md-4">
+
+<a href="/app/erp" class="text-decoration-none">
+
+<div class="card shadow-lg h-100 app-card">
+
+<div class="card-body text-center">
+
+<h3>⚙ ERP</h3>
+
+<p>Enterprise Resource Planning</p>
+
+</div>
+
+</div>
+
+</a>
+
+</div>
+
+<!-- ANALYTICS -->
+
+<div class="col-md-4">
+
+<a href="/app/analytics" class="text-decoration-none">
+
+<div class="card shadow-lg h-100 app-card">
+
+<div class="card-body text-center">
+
+<h3>📈 ANALYTICS</h3>
+
+<p>Business Intelligence & Data Analytics</p>
+
+</div>
+
+</div>
+
+</a>
+
+</div>
+
+<!-- SUPPORT -->
+
+<div class="col-md-4">
+
+<a href="/app/support" class="text-decoration-none">
+
+<div class="card shadow-lg h-100 app-card">
+
+<div class="card-body text-center">
+
+<h3>🛠 SUPPORT</h3>
+
+<p>Technical Support System</p>
+
+</div>
+
+</div>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

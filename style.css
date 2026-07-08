@@ -1,0 +1,90 @@
+.login-body{
+
+background-image:
+url("../images/background.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+height:100vh;
+
+}
+
+.dashboard-body{
+
+background-image:
+url("../images/background.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+background-attachment:fixed;
+
+min-height:100vh;
+
+}
+
+.card{
+
+border-radius:20px;
+
+}
+
+.app-card{
+
+transition:0.5s;
+
+cursor:pointer;
+
+}
+
+.app-card:hover{
+
+transform:scale(1.05);
+
+}
+body{
+
+background-image:
+url("../images/background.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+.card{
+
+border-radius:15px;
+
+}
+
+table{
+
+background:white;
+
+}
+.dashboard-body{
+    background-image:url("../images/background.jpg");
+    background-size:cover;
+    background-position:center;
+    min-height:100vh;
+}
+
+.app-card{
+    border-radius:15px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.app-card:hover{
+    transform:scale(1.05);
+    background:#f8f9fa;
+}
